@@ -2,7 +2,7 @@
 <i> Vou pedir licença pra contar a minha história. </i> Saga de um vaqueiro, Xand Avião</i>
 <br><br>
 Formado em Sistemas de Informação em 2018.2 <br><br>
-Desenvolvedor Sênior
+Desenvolvedor Sênior <br>
 <br>
 Trabalhando na Rocketseat
 <br>
