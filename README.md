@@ -5,10 +5,6 @@ Formado em Sistemas de Informação em 2018.2 <br><br>
 Desenvolvedor Sênior <br>
 <br>
 Trabalhando na Rocketseat
-<br>
-Trabalhando no Flamengo como FullCycle
-<br>
-Trabalhando na Seleção Brasileira de Futebol como FullCycle
 
 # Tecnologias
 
@@ -47,15 +43,7 @@ Trabalhando na Seleção Brasileira de Futebol como FullCycle
 <br><br>
 #BackEnd<br>
 -KnexJS<br>
--Java
 <br><br>
-## Graduações
-
--- Instrutor da capoeira Capoeira Angola e mestre da Regional<br>
--- Faixa Preta Taekwondo<br>
--- Faixa Preta Kickboxing<br>
--- Prajied primeiro no Muay Thai<br>
-- Prajied preto muay thai (Natal-RN)
 
 ## Linguagens e progresso
 <div align="center">
