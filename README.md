@@ -21,19 +21,9 @@ Trabalhando na Rocketseat
 - --- Estudando API Restful
 <br>
 - Curso de React Native na Rocketseat (trilha 2022).
-<br><br>
--- Microserviços
-<br>
--- AWS
-<br>
--- Kubernetes
-<br><br>
 
 #Javascript<br>
 -- Typescript<br>
--- Sequelize<br>
--- mongoDB<br>
--- KnexJS<br>
 <br><br>
 #FrontEnd<br>
 -- React Native<br>
@@ -41,6 +31,7 @@ Trabalhando na Rocketseat
 -- TypeScript
 <br><br>
 #BackEnd<br>
+-- mongoDB<br>
 -KnexJS<br>
 <br><br>
 
